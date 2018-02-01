@@ -25,7 +25,7 @@ A list of ideas for features and changes to cerberus. This list will frequently 
 
 # Input/Output
 
-- [ ] [[Support for different data formats|Data Formats]]
+- [ ] Support for different data formats
     - [ ] Binary files
         - [ ] Protobuf
         - [ ] BSON
