@@ -23,6 +23,10 @@ A list of ideas for features and changes to cerberus. This list will frequently 
 
 - [ ] Distributed message queue (RabbitMQ most likely)
 
+# Input/Output
+
+- [ ] [[Support for different data formats|Data Formats]]
+
 # Monitoring
 
 - [ ] Time-series metrics
