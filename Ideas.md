@@ -1,4 +1,4 @@
-A list of ideas for features and changes to cerberus. This list will frequently change and ideas listed here will not necessarily be implemented.
+A list of ideas for features and changes to heracles. This list will frequently change and ideas listed here will not necessarily be implemented.
 
 # User library
 
