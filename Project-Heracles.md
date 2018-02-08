@@ -8,7 +8,7 @@ The main differences between Cerberus and Heracles is the overall architecture, 
   - Jobs scheduled for Cerberus can be scheduled on Heracles
 - Maintain compatibility with `libcerberus`
 
-There are no promises, however maintain the following compatibility
+There are no promises however to maintain the following compatibility:
 - Internal communication between individual components of Heracles and Cerberus
 
 ## Architecture
