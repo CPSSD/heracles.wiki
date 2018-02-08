@@ -1,4 +1,4 @@
-Welcome to the cerberusTwo wiki!
+Welcome to the Heracles wiki!
 
 This is a fork of [cerberus](http://github.com/cpssd/cerberus) led by Terry and Wojciech.
 
