@@ -21,7 +21,7 @@ A list of ideas for features and changes to heracles. This list will frequently 
 
 # Network
 
-- [ ] Distributed message queue (RabbitMQ most likely)
+- [x] Distributed message queue (RabbitMQ most likely)
 
 # Input/Output
 
