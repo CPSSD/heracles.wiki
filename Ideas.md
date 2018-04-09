@@ -30,7 +30,7 @@ A list of ideas for features and changes to heracles. This list will frequently 
         - [ ] Protobuf
         - [ ] BSON
     - [ ] Text files
-        - [ ] Lines
+        - [x] Lines
         - [ ] Key-value pairs
         - [ ] JSON
     - [ ] Databases
